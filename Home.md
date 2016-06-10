@@ -77,4 +77,4 @@ After cloning the repository locally run the following commands:
 
 Use `npm update` or `bower update` periodically, especially when pulling to ensure dependencies haven't changed. Submit an issue to discuss new versions of items.
 
-After running these commands, you are good to start righting code.
+After running these commands, you are good to start writing code. At a bare minimum, run `grunt watch` while coding if you want immediate access to changes.
