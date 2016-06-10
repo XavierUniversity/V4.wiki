@@ -1,5 +1,7 @@
 # Dependency Installation
 
+[TOC]
+
 **The following steps are for Mac OSX only.**
 
 ## Homebrew and RBENV Installation
