@@ -1,7 +1,5 @@
 # Git Guidelines and Basic Usage
 
-[TOC]
-
 ## GUI
 
 If you are uninterested in learning the CLI commands here is a list of [GUI Git Clients](https://git-scm.com/download/gui/linux).
