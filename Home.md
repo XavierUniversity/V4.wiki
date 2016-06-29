@@ -1,5 +1,3 @@
-[TOC]
-
 # Welcome
 
 The template redevelopment is to focus on a cleaner core code base and integrating WCAG 2.0 Standards
